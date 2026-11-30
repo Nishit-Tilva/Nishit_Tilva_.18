@@ -1,0 +1,7 @@
+print("========================================")
+print("      KI TUITION CLASSES")
+print("Owner   : Nishit Tilva")
+print("Subject : Mathematics and Science")
+print("City    : Rajkot, Gujarat")
+print("Phone   : 90000 00000")
+print("========================================")
